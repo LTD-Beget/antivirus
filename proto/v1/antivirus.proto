@@ -63,4 +63,6 @@ message GetInfectedSitesRequest {
 
 message GetInfectedSitesResponse {
     repeated beget.antivirus.v1.structures.InfectedSite infected_site = 1;
+    // Время последней успешной проверки сайтов клиента (RFC 3339). Пусто, если сайты ещё не проверялись
+    string last_scan_time = 2;
 }
